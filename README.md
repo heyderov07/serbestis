@@ -1,4 +1,4 @@
-# serbestis
+#serbest is
 #include <stdio.h>
 #include <string.h>
 
